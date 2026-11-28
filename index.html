@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سارا کریمی | مشاور مالی و سرمایه‌گذاری</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#888}
+body.light{--bg:#fafafa;--fg:#111;--muted:#555}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Tahoma;background:var(--bg);color:var(--fg);line-height:1.7}
+.container{max-width:900px;margin:auto;padding:2rem 1.5rem}
+.hero{text-align:center;padding:5rem 0 3rem}
+h1{font-size:2.6rem}
+.btn{background:var(--fg);color:var(--bg);padding:.9rem 2rem;text-decoration:none;border-radius:4px;font-weight:600;display:inline-block;margin-top:1.5rem}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;margin:2rem 0}
+.card{border:1px solid #333;padding:1.5rem;border-radius:6px}
+</style>
+</head>
+<body>
+<div class="container">
+<header style="display:flex;justify-content:space-between"><strong>سارا کریمی</strong><button id="t" style="background:none;border:1px solid;color:inherit;padding:.4rem .8rem;border-radius:4px;cursor:pointer">روشن</button></header>
+<section class="hero">
+<h1>مشاور مالی شخصی و شرکتی</h1>
+<p>کمک به شما در ساخت استراتژی مالی، مدیریت بودجه و سرمایه‌گذاری هوشمند</p>
+<a href="#book" class="btn">رزرو جلسه مشاوره</a>
+</section>
+<section>
+<h2>خدمات</h2>
+<div class="services">
+<div class="card"><h3>برنامه‌ریزی مالی</h3><p>طراحی نقشه راه مالی شخصی</p></div>
+<div class="card"><h3>بودجه‌بندی</h3><p>کنترل هزینه‌ها و پس‌انداز</p></div>
+<div class="card"><h3>سرمایه‌گذاری</h3><p>مشاوره ریسک و پرتفولیو</p></div>
+</div>
+</section>
+<section id="book">
+<h2>رزرو وقت</h2>
+<p>جلسه اول رایگان. تماس: ۰۹۱۲-۳۴۵-۶۷۸۹ یا تلگرام</p>
+</section>
+<footer style="text-align:center;padding:2rem;color:var(--muted)">&copy; ۱۴۰۵ سارا کریمی — مشاور مالی</footer>
+</div>
+<script>document.getElementById('t').onclick=function(){document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'تیره':'روشن'}</script>
+</body>
+</html>
